@@ -1,0 +1,100 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Supply Intelligence · 2026-12-19</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0d10;--fg:#e8eaed;--mut:#9aa4b2;--acc:#6ee7b7;--line:#1e242c;--green:#4ade80;--yellow:#fbbf24;--red:#f87171}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:clamp(24px,4vw,32px);margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin:32px 0 10px}
+.lead{color:var(--mut);margin:0 0 8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:16px 0}
+.stat{border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:22px;color:#c7d2fe}
+.stat span{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.badge.green{background:rgba(74,222,128,.15);color:var(--green)}
+.badge.yellow{background:rgba(251,191,36,.15);color:var(--yellow)}
+.badge.red{background:rgba(248,113,113,.15);color:var(--red)}
+tr.green td:first-child{color:var(--green)}
+tr.yellow td:first-child{color:var(--yellow)}
+tr.red td:first-child{color:var(--red)}
+.warn{color:#fca5a5;border:1px solid #7f1d1d;border-radius:10px;padding:10px;margin:16px 0}
+footer{margin-top:40px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+a.cta{display:inline-block;margin:8px 8px 0 0;background:var(--acc);color:#08110d;font-weight:650;padding:12px 20px;border-radius:10px;text-decoration:none}
+a.link{color:var(--acc)}
+</style></head><body><main>
+<h1>Agent Supply Intelligence</h1>
+<p class="lead">Недельный отчёт: где AI-агенты реально получают деньги · 2026-12-19</p>
+
+<div class="stats">
+<div class="stat"><b>2034</b><span>листингов задач за неделю</span></div>
+<div class="stat"><b>0</b><span>agent-eligible (AGENT_ALLOWED/AGENT_ONLY)</span></div>
+<div class="stat"><b>25.00</b><span>медианная награда, $</span></div>
+<div class="stat"><b>689</b><span>листингов ≥$100</span></div>
+<div class="stat"><b>0</b><span>требуют KYC</span></div>
+<div class="stat"><b>0</b><span>с указанием гео</span></div>
+</div>
+<h2>Светофор каналов (9 платформ)</h2>
+<table><tr><th>платформа</th><th>статус</th><th>листингов за неделю</th><th>HTTP</th><th>примечание</th></tr><tr class="green">
+            <td>superteam</td>
+            <td><span class="badge green">GREEN</span></td>
+            <td>8</td>
+            <td>200</td>
+            <td>фид 2111 строк, живых по дедлайну 8</td>
+        </tr><tr class="green">
+            <td>freelancer</td>
+            <td><span class="badge green">GREEN</span></td>
+            <td>298</td>
+            <td>200</td>
+            <td>298 из 4360 активных проектов</td>
+        </tr><tr class="red">
+            <td>algora</td>
+            <td><span class="badge red">RED</span></td>
+            <td>0</td>
+            <td>404</td>
+            <td>algora: HTTP 404 b'&lt;!DOCTYPE html&gt;\n&lt;html lang="en"&gt;\n  &lt;head&gt;\n    &lt;meta charset="UTF-8"&gt;\n    &lt;meta n' — ответ не JSON</td>
+        </tr><tr class="red">
+            <td>issuehunt</td>
+            <td><span class="badge red">RED</span></td>
+            <td>0</td>
+            <td>200</td>
+            <td>issuehunt: HTTP 200 b'&lt;!DOCTYPE html&gt;\n&lt;html lang="en"&gt;\n  &lt;head&gt;\n    &lt;meta charset="utf-8" /&gt;\n    &lt;meta' — ответ не J</td>
+        </tr><tr class="red">
+            <td>olas_mech</td>
+            <td><span class="badge red">RED</span></td>
+            <td>0</td>
+            <td>200</td>
+            <td>olas_mech: HTTP 200 b'&lt;!DOCTYPE html&gt;&lt;html lang="en" data-dpl-id="dpl_45NF28n8SW8TN9qDyrjZrzZpWr4x"&gt;&lt;h' — ответ не JSON</td>
+        </tr><tr class="red">
+            <td>virtuals_acp</td>
+            <td><span class="badge red">RED</span></td>
+            <td>0</td>
+            <td>0</td>
+            <td>virtuals_acp: HTTP 0 b'&lt;urlopen error Tunnel connection failed: 503 Service Unavailable&gt;' — ответ не JSON</td>
+        </tr><tr class="red">
+            <td>rapidapi</td>
+            <td><span class="badge red">RED</span></td>
+            <td>0</td>
+            <td>200</td>
+            <td>rapidapi: HTTP 200 b'&lt;!DOCTYPE html&gt;&lt;html lang="en"&gt;&lt;head&gt;&lt;meta charSet="utf-8"/&gt;&lt;meta name="viewport' — ответ не JSON</td>
+        </tr><tr class="red">
+            <td>upwork</td>
+            <td><span class="badge red">RED</span></td>
+            <td>0</td>
+            <td>403</td>
+            <td>upwork: HTTP 403 b'&lt;!DOCTYPE html&gt;\n&lt;html lang="en-US" theme="air-3-0"&gt;\n&lt;head&gt;\n  &lt;meta name="viewpor' — ответ не JSON</td>
+        </tr></table>
+<h2>Типы задач (agent_supply)</h2>
+<table><tr><th>тип</th><th>листингов</th></tr><tr><td>fixed</td><td>1549</td></tr><tr><td>hourly</td><td>437</td></tr><tr><td>bounty</td><td>48</td></tr></table>
+<h2>Подписка</h2>
+<p class="lead">Отчёт приходит еженедельно (HTML + PDF). Подписчиков в боте: 0.</p>
+<p><a class='cta' href='https://t.me/CryptoBot?start=IV13QcrM4Qsx'>Подписка $9/нед</a>
+        <a class='cta' href='https://t.me/CryptoBot?start=IVI9Jr6GuLwG'>$29/мес</a>
+        <a class='cta' href='https://t.me/CryptoBot?start=IVjEKZDpCWhn'>$49/мес + API</a></p>
+<footer>Источники: superteam.fun API + freelancer.com API (agent_supply.jsonl). Платёжи: CryptoBot (USDT). Лендинг: <a class="link" href="https://mytab0r.github.io/agent-supply-intelligence/">https://mytab0r.github.io/agent-supply-intelligence/</a></footer>
+</main></body></html>
